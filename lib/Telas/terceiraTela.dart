@@ -9,7 +9,7 @@ class terceiraTela extends StatelessWidget {
   Widget build(BuildContext context) {
     final d = dados ?? {};
     return Scaffold(
-      appBar: AppBar(title: const Text("Terceira Tela (Privada, com dados)")),
+      appBar: AppBar(title: const Text("Terceira Tela (Privada, com dados) / Módulo 3")),
       body: Center(
         child: d.isEmpty
             ? const Text("Nenhum dado recebido.")
@@ -22,7 +22,7 @@ class terceiraTela extends StatelessWidget {
                   const SizedBox(height: 20),
                   ElevatedButton(
                     onPressed: () => Navigator.of(context).pushNamed('/'),
-                    child: const Text('Voltar'),
+                    child: const Text('Sair para Login'),
                   ),
                 ],
               ),
